@@ -1,7 +1,4 @@
-<img width="2877" height="2295" alt="1000042154" src="https://github.com/user-attachments/assets/80484300-490d-40d8-83cf-bb2889e67830" />
+![1000042415](https://github.com/user-attachments/assets/7fff6ffd-ecea-4764-b898-2d6f998e2668)
 
 
-
-
-× . follow main instead :)
 
