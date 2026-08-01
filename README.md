@@ -1,4 +1,2 @@
-![1000042415](https://github.com/user-attachments/assets/7fff6ffd-ecea-4764-b898-2d6f998e2668)
-
-
+<img width="126" height="176" alt="1000056594" src="https://github.com/user-attachments/assets/a69f9e76-c410-4944-8704-e0ce5a21f33e" />
 
